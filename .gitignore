@@ -1,0 +1,23 @@
+# 케이스 원본/가공 데이터 — 과정 제공 자료라 공개 저장소에는 올리지 않는다.
+# (비공개 컴패니언 저장소 electrahub-practice-data 에 별도 보관 — README 참고)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# 강사 답안 노트북 · 케이스 브리프 PDF · 정답 데이터 — 학습 무결성 때문에 비공개 유지.
+reference/
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code 로컬 설정 (머신별 권한 설정, 공유 불필요)
+.claude/settings.local.json
