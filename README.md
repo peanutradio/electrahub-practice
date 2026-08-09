@@ -66,7 +66,7 @@ reports/           ← 최종 HTML 비즈니스 리포트 (11단계에서 생성
 원본 CSV(`ElectraHub_Data.csv`)와 가공 데이터는 과정에서 제공된 케이스 자료라 이 공개
 저장소에는 올리지 않았습니다. 개인적으로 다시 받아야 할 경우 비공개 저장소에 보관해두었습니다.
 
-→ [electrahub-practice-data](https://github.com/REPLACE_ME/electrahub-practice-data) (private, 소유자만 접근 가능)
+→ [electrahub-practice-data](https://github.com/peanutradio/electrahub-practice-data) (private, 소유자만 접근 가능)
 
 ## 관련 학습 노트
 
